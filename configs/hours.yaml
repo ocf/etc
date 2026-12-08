@@ -70,3 +70,7 @@ holidays:
       - ['09:00', '18:00']
   - date: [2026-11-25, 2026-11-28]
     reason: Thanksgiving Break
+  - date: [2026-12-07, 2026-12-11]
+    reason: RRR Week Expansion
+    hours:
+      - ['09:00', '22:00']
